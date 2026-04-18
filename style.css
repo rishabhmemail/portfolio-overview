@@ -1,0 +1,93 @@
+body {
+  padding: 0;
+  margin: 0;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  text-transform: capitalize;
+  background-color: #f1f3e0;
+  min-height: 100vh;
+  height: auto;
+}
+.hero-section {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  height: auto;
+}
+.brand-label img {
+  width: 70px;
+  margin-top: 50px;
+  border-radius: 99px;
+}
+.sub-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px 0px;
+}
+.sub-container em {
+  font-size: 45px;
+  margin-top: 60px;
+
+  font-family:
+    "Courier New", Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+}
+.sub-container p {
+  width: 450px;
+  text-align: center;
+
+  font-size: 16px;
+  color: #005461;
+}
+.button-style {
+  border: none;
+  color: #ca6180;
+  background-color: #f1f3e0;
+  font-size: 15px;
+  margin-top: 20px;
+}
+.project-container {
+  text-align: center;
+
+  padding: 20px 25px;
+  height: 300px;
+}
+.sub-project span {
+  font-size: 30px;
+  color: #ca6180;
+  padding: 20px 25px;
+}
+.sub-project p {
+  color: #280905;
+  margin-bottom: 50px;
+}
+.sub-card {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 30px;
+}
+.card img {
+  width: 350px;
+}
+.card span {
+  padding: 5px 10px;
+  font-style: italic;
+  color: #280905;
+}
+@media screen and (min-width: 480px) and (max-width: 768px) {
+  body {
+  }
+  .sub-card {
+    grid-template-columns: 1fr 1fr;
+  }
+  .card img {
+    width: 300px;
+  }
+  .card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+}
